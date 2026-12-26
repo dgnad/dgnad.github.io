@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our team won all three tracks in the SNP category at the <a href="https://ipc2026-numeric.github.io/" target="_blank">International Planning Competition 2027<a>.
+Our team won all three tracks in the SNP category at the <a href="https://ipc2026-numeric.github.io/" target="_blank">International Planning Competition 2026<a>.
