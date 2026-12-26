@@ -410,7 +410,7 @@ ninja.data = [{
           section: "News",},{id: "news-we-have-two-papers-accepted-at-socs-2026",
           title: 'We have two papers accepted at SoCS 2026.',
           description: "",
-          section: "News",},{id: "news-our-team-won-all-three-tracks-in-the-snp-category-at-the-international-planning-competition-2027",
+          section: "News",},{id: "news-our-team-won-all-three-tracks-in-the-snp-category-at-the-international-planning-competition-2026",
           title: 'Our team won all three tracks in the SNP category at the International...',
           description: "",
           section: "News",},{id: "news-we-have-five-papers-accepted-at-aaai-2027",
