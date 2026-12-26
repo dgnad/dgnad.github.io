@@ -416,6 +416,9 @@ ninja.data = [{
           section: "News",},{id: "news-we-have-five-papers-accepted-at-aaai-2027",
           title: 'We have five papers accepted at AAAI 2027.',
           description: "",
+          section: "News",},{id: "news-we-have-a-paper-accepted-at-aamas-2027",
+          title: 'We have a paper accepted at AAMAS 2027.',
+          description: "",
           section: "News",},{id: "tools-count-downward",
           title: 'Count Downward',
           description: "Numeric planning with abstraction heuristics, participant of the International Planning Competition 2026.",
@@ -436,6 +439,11 @@ ninja.data = [{
           description: "Counting and reasoning about the plans of a classical planning problem.",
           section: "Tools",handler: () => {
               window.location.href = "/tools/planalyst/";
+            },},{id: "tools-plancopilot",
+          title: 'PlanCopilot',
+          description: "A natural-language chat interface for exploring plan spaces with PlanPilot, based on the BSc project of Paul Horn.",
+          section: "Tools",handler: () => {
+              window.location.href = "/tools/plancopilot/";
             },},{id: "tools-planforge",
           title: 'PlanForge',
           description: "A numeric planner written in Rust that natively supports numeric variables.",
