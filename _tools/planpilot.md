@@ -2,7 +2,7 @@
 layout: page
 title: PlanPilot
 description: Interactive exploration of the plan space of classical planning problems.
-github: https://github.com/abcorrea/planpilot
+github: https://github.com/dgnad/planpilot
 img:
 importance: 2
 category: work
@@ -21,7 +21,7 @@ The tool builds on our work on interactive plan-space exploration
 {% cite kornherr-et-al-icaps2025systemdemos %}.
 
 The implementation is available on
-[GitHub](https://github.com/abcorrea/planpilot).
+[GitHub](https://github.com/dgnad/planpilot).
 
 Demo videos:
 [video 1](https://youtu.be/stovYamkur0),
@@ -29,3 +29,6 @@ Demo videos:
 
 See also the related [Planalyst](/tools/planalyst/) project for counting and
 reasoning about plans.
+
+For a natural-language chat interface to PlanPilot, see
+[PlanCopilot](/tools/plancopilot/).
